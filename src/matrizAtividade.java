@@ -59,7 +59,7 @@ public class matrizAtividade {
                         // Como ele ainda não bateu no fundo, a matemática garante que existe uma linha abaixo dele.
                     }
 
-                    //OBS.: EU FIZ O CÓDIGO, SÓ PEDI QUE A IA ME EXPLICASSE MELHOR OS PASSOS
+                    
                 }
             }
         }
